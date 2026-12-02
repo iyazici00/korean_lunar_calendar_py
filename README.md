@@ -3,7 +3,7 @@
 <p align="center">
   Convert between the <strong>Korean lunar calendar</strong> (음력) and the
   <strong>Gregorian solar calendar</strong> (양력) — entirely offline, following the
-  <a href="https://astro.kasi.re.kr/">KARI</a> (Korea Astronomy and Space Science Institute) standard.
+  <a href="https://astro.kasi.re.kr/">KASI</a> (Korea Astronomy and Space Science Institute) standard.
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 </p>
 
 > The Korean and Chinese lunar calendars share the same astronomical basis but can fall on
-> different dates. This library uses the Korean (KARI) standard.
+> different dates. This library uses the Korean (KASI) standard.
 
 ## Features
 
@@ -129,8 +129,8 @@ python -m unittest -v
 
 ## Acknowledgements
 
-Conversion data follows the [KARI (Korea Astronomy and Space Science Institute)](https://astro.kasi.re.kr/)
-Korean lunar–solar standard. Many thanks to KARI for publishing the reference tables.
+Conversion data follows the [KASI (Korea Astronomy and Space Science Institute)](https://astro.kasi.re.kr/)
+Korean lunar–solar standard. Many thanks to KASI for publishing the reference tables.
 
 ## License
 

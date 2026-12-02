@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "korean_lunar_calendar"
 dynamic = ["version"]
-description = "Convert the Korean lunar calendar to/from the Gregorian solar calendar (KARI standard)."
+description = "Convert the Korean lunar calendar to/from the Gregorian solar calendar (KASI standard)."
 readme = "README.md"
 requires-python = ">=3.6"
 license = "MIT"

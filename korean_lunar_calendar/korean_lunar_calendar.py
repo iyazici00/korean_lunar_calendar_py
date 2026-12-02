@@ -4,7 +4,7 @@
 KoreanLunarCalendar
 Here is a library to convert Korean lunar-calendar to Gregorian calendar.
 Korean calendar and Chinese calendar is same lunar calendar but have different date.
-This follow the KARI(Korea Astronomy and Space Science Institute)
+This follow the KASI(Korea Astronomy and Space Science Institute)
 @author : usingsky@gmail.com
 """
 

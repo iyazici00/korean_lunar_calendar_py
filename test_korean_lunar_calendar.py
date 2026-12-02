@@ -5,7 +5,7 @@ Tests for KoreanLunarCalendar.
 Run from this directory:
     python -m unittest -v
 
-Expected values are taken from the KARI standard (cross-checked against the
+Expected values are taken from the KASI standard (cross-checked against the
 JavaScript/Java ports of this library).
 """
 import datetime
